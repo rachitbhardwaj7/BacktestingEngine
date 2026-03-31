@@ -87,7 +87,21 @@ g++ -std=c++11 -o backtest_engine.exe src/main.cpp -I src
 ### Output
 Results are printed to console AND saved to `output/backtest_results.txt`
 
-## Sample Output
+## Strategy Visualization
+
+To visualize the trading signals and price movement:
+
+```bash
+python visualize.py
+```
+
+This generates a chart showing:
+- **Blue Line**: Stock price over time
+- **Orange Dashed Line**: 5-day moving average
+- **Green Triangles**: BUY signals (where strategy buys)
+- **Red Triangles**: SELL signals (where strategy sells)
+
+The chart is saved to `output/strategy_visualization.png`
 
 ```
 Backtesting Engine - Simple Moving Average Crossover Strategy
