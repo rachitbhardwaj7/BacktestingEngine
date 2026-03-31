@@ -1,0 +1,16 @@
+===== BACKTEST RESULTS =====
+Initial Capital: $10000.00
+Final Portfolio Value: $10474.30
+Total Profit/Loss: $474.30
+Return (%): 4.74%
+
+===== TRADES =====
+Total Trades: 6
+Total Completed Trades: 3
+
+--- Trade Details ---
+Entry Date  Exit Date   Entry Price Exit Price  Shares    Profit/Loss Return %  
+--------------------------------------------------------------------------------
+2024-01-05  2024-01-15  103.10      107.90      92        441.60      4.66      %
+2024-01-16  2024-01-18  110.20      109.50      90        -63.00      -0.64     %
+2024-01-19  2024-01-20  112.30      113.40      87        95.70       0.98      %
